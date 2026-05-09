@@ -1,0 +1,53 @@
+.app {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  background: #000008;
+}
+
+.arrow-overlay {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 10;
+}
+
+/* Start/Stop button */
+.start-btn {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 400;
+  padding: 14px 32px;
+  border-radius: 40px;
+  border: none;
+  font-family: 'Orbitron', monospace;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.start-btn.start {
+  background: linear-gradient(135deg, #00d4ff, #7b2fff);
+  color: #000;
+  box-shadow: 0 0 24px rgba(0,212,255,0.4);
+}
+
+.start-btn.start:hover {
+  box-shadow: 0 0 40px rgba(0,212,255,0.6);
+  transform: translateX(-50%) scale(1.04);
+}
+
+.start-btn.stop {
+  background: rgba(255,68,68,0.15);
+  color: #ff6666;
+  border: 1px solid rgba(255,68,68,0.4);
+}
+
+.start-btn.stop:hover {
+  background: rgba(255,68,68,0.25);
+}
